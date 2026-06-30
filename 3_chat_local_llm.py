@@ -124,7 +124,7 @@ print("""
 - The system prompt in Demo 2 changed its PERSONALITY (not knowledge)
 - Demo 3 showed STREAMING: the model generates one token at a time
   and we printed each token as it arrived
-  → This is how ChatGPT's typing effect works!
+  -> This is how ChatGPT's typing effect works!
 - Parameters vs Context:
     Parameters = the model's "knowledge" baked in during training
     Context     = what you give it in the prompt right now
