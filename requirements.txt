@@ -1,0 +1,6 @@
+sentence-transformers==3.4.1
+transformers
+torch
+numpy
+tiktoken
+requests
